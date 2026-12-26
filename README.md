@@ -2,7 +2,7 @@
 
 ![Android 7.0](https://img.shields.io/badge/Android-7.0-257de0) ![MediaTek MT5863](https://img.shields.io/badge/MediaTek-MT5863-257de0) ![RAM 803 MB](https://img.shields.io/badge/RAM-803_MB-f47230) [![MIT](https://img.shields.io/badge/lisenziya-MIT-666)](LICENSE)
 
-**[Tam analiz](ANALIZ.md)** · [English](README.en.md) · [Nəticə](#nəticə) · [İstifadə](#istifadə) · [Nə tapdıq](#nə-tapdıq) · [Təhlükəsizlik](#təhlükəsizlik)
+**[Tam analiz](ANALIZ.md)** · [English](README.en.md) · [Zavod halı](#televizor-və-zavod-halı) · [Nəticə](#nəticə) · [Necə işlədilir](#necə-işlədilir) · [Nə tapdıq](#nə-tapdıq) · [Təhlükəsizlik](#təhlükəsizlik)
 
 803 MB yaddaşı olan köhnə Starx televizorunu reklamdan təmizlədik və Full HD filmi axıcı göstərən vəziyyətə gətirdik. Bu repoda işlətdiyimiz skript, siyahılar, ana səhifə dizaynı və bütün ölçmələr var.
 
@@ -93,7 +93,7 @@ Film və serial 24–25 FPS olur, ona görə rahat gedir. 60 FPS video bu televi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/chart-idle-dark.svg"><img src="img/chart-idle-light.svg" alt="TV menyusunda boş RAM"></picture>
 
-## İstifadə
+## Necə işlədilir
 
 Kompüterdə `adb` lazımdır. TV ilə kompüter eyni Wi-Fi-da olmalıdır. IP-ni TV-nin şəbəkə ayarlarından götür.
 
