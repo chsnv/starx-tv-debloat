@@ -1,0 +1,14 @@
+gosterici,zavod_hali,temizlikden_sonra,qeyd
+RAM cəmi MB,803,803,
+RAM boş MB,273,375,TV menyusunda
+RAM istifadədə MB,530,428,cəmi minus boş
+Swap cəmi MB,290,290,sıxılmış (zram)
+Swap istifadədə MB,130,83,"sonra: ayrı oxunuş, yenidən başladandan sonra, boş RAM 373 MB"
+CPU nüvə,4,4,MediaTek MT5863
+CPU tezliyi MHz,804,804,maksimum
+CPU boşda faiz,,1,zavod halında təmiz ölçülməyib
+Bluetooth çökməsi saniyə aralığı,8.5,,sonra: söndürülüb
+Proqram yaddaşı cəmi GB (/data),4.3,4.3,
+Proqram yaddaşı dolu GB (/data),0.67,1.1,sonra: SmartTube LTvLauncher və Brave daxil
+Proqram yaddaşı boş GB (/data),3.6,3.1,
+Sistem bölməsi GB (/system),1.6,1.6,994 MB dolu; dəyişdirilməyib

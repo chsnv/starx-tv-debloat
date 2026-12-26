@@ -10,9 +10,29 @@ We cleaned a Starx 32LN5150 (MediaTek MT5863, 803 MB RAM, Android 7) of ads and 
 
 <sub>Ad cards and the place name are blurred on purpose.</sub>
 
+## Hardware and stock state
+
+MediaTek MT5863 (4 cores, up to 804 MHz), Mali-450 GPU, 803 MB RAM plus 290 MB compressed swap, 8 GB flash (4.3 GB for apps, 1.6 GB system).
+
+In the TV menu, no video playing:
+
+| | Stock | After cleanup |
+|---|---:|---:|
+| Free RAM | 273 MB (34%) | **375 MB (47%)** |
+| Used RAM | 530 MB | **428 MB** |
+| Used swap | 130 MB | **83 MB** |
+| CPU load | no clean reading | **about 1%** |
+| Bluetooth service crash | every 8.5 s | **none** |
+| App storage used | 686 MB | 1.1 GB |
+| App storage free | 3.6 GB | 3.1 GB |
+
+Storage use went up because we installed new apps and only disabled the old ones.
+
+<sub>These are separate single readings, the stock one 10 minutes after boot. The 1% CPU reading predates removing Google services. The only stock CPU reading was distorted by our own measuring commands, so it is left out.</sub>
+
 ## Result
 
-The same Full HD film in Brave, first 8 minutes. The only change between the two runs is a memory limit for Brave.
+The same Full HD film in Brave, first 8 minutes. "Before" is not the stock state here: both runs came after the ad cleanup, and the only change between them is a memory limit for Brave.
 
 | | Before | After |
 |---|---:|---:|

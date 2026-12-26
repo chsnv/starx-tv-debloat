@@ -104,7 +104,7 @@ def charts(c):
                           round(100 - float(r["itki_faiz"]), 0),
                           f'{float(r["gorunen_fps"]):.0f} / {r["menbe_fps"]} FPS, CPU {r["cpu_orta_faiz"]}%') for r in fm],
                         "%", 100, c, 230),
-        "idle": bars("Boşda qalan RAM", "Ana səhifədə, heç nə açıq olmayanda",
+        "idle": bars("Boşda qalan RAM", "TV menyusunda, video getməyəndə",
                      [(r["merhele"], float(r["bos_ram_mb"]), f'{r["bos_ram_mb"]} MB boş') for r in rows("bosda_ram")], " MB", 400, c, 230),
     }
 

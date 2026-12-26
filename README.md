@@ -10,9 +10,36 @@
 
 <sub>Əvvəlki şəkildə reklam kartları və yer adı qəsdən bulanıqlaşdırılıb.</sub>
 
+## Televizor və zavod halı
+
+| | |
+|---|---|
+| Model | Starx 32LN5150, lövhə TP.MT5510S.PB802 |
+| Prosessor (CPU) | MediaTek MT5863, 4 nüvə, ən çoxu 804 MHz |
+| Qrafika (GPU) | ARM Mali-450 MP |
+| RAM | 803 MB, üstəgəl 290 MB sıxılmış swap |
+| Yaddaş (storage) | 8 GB flash: 4.3 GB proqramlar üçün, 1.6 GB sistem |
+| Sistem | Android 7.0, Google Play sertifikatı yoxdur |
+
+Heç nəyə toxunmamış və bütün təmizlikdən sonra, TV menyusunda, video getməyəndə:
+
+| | Zavod halı | Sonra |
+|---|---:|---:|
+| Boş RAM | 273 MB (34%) | **375 MB (47%)** |
+| İstifadədə olan RAM | 530 MB | **428 MB** |
+| İstifadədə olan swap | 130 MB | **83 MB** |
+| Prosessor yükü | təmiz ölçülməyib | **təxminən 1%** |
+| Bluetooth xidmətinin çökməsi | hər 8.5 saniyədən bir | **yoxdur** |
+| Proqram yaddaşı, dolu | 686 MB | 1.1 GB |
+| Proqram yaddaşı, boş | 3.6 GB | 3.1 GB |
+
+Yaddaşda yer azalıb, çünki yeni proqramlar qurulub, söndürülənlər isə silinməyib. Yer onsuz da problem deyildi, çatışmayan RAM idi.
+
+<sub>Rəqəmlər ayrı-ayrı oxunuşlardır. Zavod halındakı oxunuş TV açılandan 10 dəqiqə sonra alınıb. Prosessorun 1%-i Google xidmətləri silinməmişdən əvvəl ölçülüb. Zavod halında prosessor yükünün yeganə oxunuşuna ölçmə əmrlərinin öz yükü qarışıb, ona görə yazılmayıb.</sub>
+
 ## Nəticə
 
-Brave brauzerində eyni Full HD film, ilk 8 dəqiqə. İki sınaq arasında dəyişən tək şey Brave-ə qoyulan yaddaş həddidir.
+Brave brauzerində eyni Full HD film, ilk 8 dəqiqə. Burada "əvvəl" zavod halı deyil: hər iki sınaq reklam təmizliyindən sonra aparılıb, dəyişən tək şey Brave-ə qoyulan yaddaş həddidir.
 
 | | Əvvəl | Sonra |
 |---|---:|---:|
@@ -60,16 +87,7 @@ Film və serial 24–25 FPS olur, ona görə rahat gedir. 60 FPS video bu televi
 
 ### Heç nə açıq olmayanda
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/chart-idle-dark.svg"><img src="img/chart-idle-light.svg" alt="Ana səhifədə boş RAM"></picture>
-
-## Televizor
-
-| | |
-|---|---|
-| Model | Starx 32LN5150, lövhə TP.MT5510S.PB802 |
-| Prosessor | MediaTek MT5863, 4 nüvə, 804 MHz |
-| Yaddaş | 803 MB RAM, 289 MB sıxılmış swap, 8 GB flash |
-| Sistem | Android 7.0, Google Play sertifikatı yoxdur |
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/chart-idle-dark.svg"><img src="img/chart-idle-light.svg" alt="TV menyusunda boş RAM"></picture>
 
 ## İstifadə
 
