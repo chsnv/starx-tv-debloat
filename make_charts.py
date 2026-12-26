@@ -89,16 +89,16 @@ def charts(c):
     t = [60, 120, 180, 240, 300, 360, 420, 480]
     fm = rows("formatlar")
     return {
-        "fps": lines("Brave, Full HD film: ekranda görünən FPS", "Filmin hər dəqiqəsinin ortalaması, 8 dəqiqə",
+        "fps": lines("Brave, Full HD film: ekranda görünən FPS", "Sınağın hər dəqiqəsinin ortalaması, 8 dəqiqə",
                      [(n1, "a", [(float(r["deqiqe"]), float(r["evvel_fps"])) for r in f]),
                       (n2, "b", [(float(r["deqiqe"]), float(r["sonra_fps"])) for r in f])],
-                     " FPS", 8, range(1, 9), one, "dəqiqə, filmin əvvəlindən", 30, [0, 10, 20, 30], c, (24, "Filmin öz sürəti: 24 FPS")),
+                     " FPS", 8, range(1, 9), one, "dəqiqə, sınağın əvvəlindən", 30, [0, 10, 20, 30], c, (24, "Filmin öz sürəti: 24 FPS")),
         "ram": lines("Film gedərkən boş RAM", "TV-nin cəmi 803 MB yaddaşı var",
                      [(n1, "a", pick(e, "bos_ram_mb")), (n2, "b", pick(s, "bos_ram_mb"))],
-                     " MB", 480, t, mm, "dəqiqə, filmin əvvəlindən", 300, [0, 100, 200, 300], c),
+                     " MB", 480, t, mm, "dəqiqə, sınağın əvvəlindən", 300, [0, 100, 200, 300], c),
         "cpu": lines("Film gedərkən prosessor yükü", "4 nüvənin ümumi yükü, disk gözləməsi sayılmır",
                      [(n1, "a", pick(e, "cpu_faiz")), (n2, "b", pick(s, "cpu_faiz"))],
-                     "%", 480, t, mm, "dəqiqə, filmin əvvəlindən", 100, [0, 25, 50, 75, 100], c),
+                     "%", 480, t, mm, "dəqiqə, sınağın əvvəlindən", 100, [0, 25, 50, 75, 100], c),
         "formats": bars("Hansı video axıcı gedir?", "Videodakı kadrların neçə faizi ekrana çıxır (çox yaxşıdır)",
                         [(r["yoxlama"].replace(" (hədd ilə)", "").replace(" (SmartTube)", ""),
                           round(100 - float(r["itki_faiz"]), 0),

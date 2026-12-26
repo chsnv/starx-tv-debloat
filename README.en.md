@@ -1,6 +1,6 @@
 # Starx TV: clearing ads and stutter from an old Android TV
 
-[Azərbaycanca](README.md)
+[Azərbaycanca](README.md) · [Full analysis (Azerbaijani)](ANALIZ.md)
 
 We cleaned a Starx 32LN5150 (MediaTek MT5863, 803 MB RAM, Android 7) of ads and got Full HD films to play smoothly. This repo holds the script, the package lists, the home screen design and every measurement.
 
@@ -46,6 +46,19 @@ The same Full HD film in Brave, first 8 minutes. "Before" is not the stock state
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/chart-fps-dark.svg"><img src="img/chart-fps-light.svg" alt="Visible FPS per minute, before (blue) and after (orange)"></picture>
 
 <sub>Blue: before. Orange: after. Dashed line: the film's own 24 FPS.</sub>
+
+| Minute | FPS before | FPS after | Lost frames before | Lost frames after | Freezes before | Freezes after |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 22.4 | 22.1 | 5.0% | 5.0% | 0 | 0 |
+| 2 | 23.2 | 22.6 | 2.8% | 5.6% | 1 | 1 |
+| 3 | 21.8 | 23.5 | 8.8% | 2.0% | 1 | 0 |
+| 4 | 20.9 | 23.7 | 14.0% | 1.2% | 0 | 0 |
+| 5 | 20.9 | 23.1 | 12.8% | 3.5% | 0 | 0 |
+| 6 | 13.7 | 23.7 | 19.4% | 1.2% | 3 | 0 |
+| 7 | 6.9 | 23.8 | 31.6% | 0.7% | 8 | 0 |
+| 8 | 2.1 | 23.7 | 57.5% | 0.8% | 5 | 0 |
+
+Free RAM dropped below 100 MB in minute 4. FPS collapsed in minute 6, when the TV also began waiting on its flash storage.
 
 | Video | Visible FPS | Lost frames | CPU, median | Free RAM, median |
 |---|---:|---:|---:|---:|

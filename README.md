@@ -1,6 +1,8 @@
 # Starx TV: köhnə Android TV-ni reklamdan və donmadan təmizləmək
 
-[English](README.en.md)
+![Android 7.0](https://img.shields.io/badge/Android-7.0-257de0) ![MediaTek MT5863](https://img.shields.io/badge/MediaTek-MT5863-257de0) ![RAM 803 MB](https://img.shields.io/badge/RAM-803_MB-f47230) [![MIT](https://img.shields.io/badge/lisenziya-MIT-666)](LICENSE)
+
+**[Tam analiz](ANALIZ.md)** · [English](README.en.md) · [Nəticə](#nəticə) · [İstifadə](#istifadə) · [Nə tapdıq](#nə-tapdıq) · [Təhlükəsizlik](#təhlükəsizlik)
 
 803 MB yaddaşı olan köhnə Starx televizorunu reklamdan təmizlədik və Full HD filmi axıcı göstərən vəziyyətə gətirdik. Bu repoda işlətdiyimiz skript, siyahılar, ana səhifə dizaynı və bütün ölçmələr var.
 
@@ -70,6 +72,8 @@ Brave brauzerində eyni Full HD film, ilk 8 dəqiqə. Burada "əvvəl" zavod hal
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/chart-ram-dark.svg"><img src="img/chart-ram-light.svg" alt="Film gedərkən boş RAM, əvvəl və sonra"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/chart-cpu-dark.svg"><img src="img/chart-cpu-light.svg" alt="Film gedərkən prosessor yükü, əvvəl və sonra"></picture>
+
+Statistika, səbəb zənciri və ölçmə üsulu: **[ANALIZ.md](ANALIZ.md)**
 
 ### Hansı video axıcı gedir
 
@@ -172,7 +176,7 @@ Bu firmware-də ADB icazə soruşmur: Wi-Fi-dakı istənilən cihaz TV-ni idarə
 - **CPU və RAM:** `/proc/stat` və `/proc/meminfo`.
 - **Boş RAM:** hər mərhələdə bir oxunuş.
 
-Hər sınaq bir dəfə keçirilib, eyni TV-də. 60 FPS sınaqları qısadır. Başqa televizorda rəqəmlər fərqli olacaq. Xam rəqəmlər `data/` qovluğundadır, diaqramları `make_charts.py` çəkir.
+Hər sınaq bir dəfə keçirilib, eyni TV-də. 60 FPS sınaqları qısadır. Başqa televizorda rəqəmlər fərqli olacaq. Xam rəqəmlər `data/` qovluğundadır, diaqramları `make_charts.py` çəkir, statistikanı `analyze.py` hesablayır.
 
 **Skriptlər nə qədər sınanıb:** `info`, `backup`, `apply` və Google sil/qaytar yolu (bir kiçik paketlə) bu TV-də, `restore` isə yalnız TV-ni təqlid edən proqramla yoxlanıb. `brave-limit` və `measure` skript kimi TV-də işlədilməyib, amma TV-dəki hədd eyni sətirlə qoyulub.
 
