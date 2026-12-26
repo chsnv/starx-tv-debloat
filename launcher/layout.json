@@ -1,0 +1,228 @@
+{
+ "version": 1,
+ "settings": {
+  "auto_add_new_apps": true,
+  "app_highlight_animation_enabled": false,
+  "app_key_click_enabled": true,
+  "auto_hide_app_bar": false,
+  "show_category_titles": false,
+  "show_category_app_count": false,
+  "show_app_names_below_icons": false,
+  "app_banner_shape": "premium",
+  "hide_highlight_outline_on_homescreen": false,
+  "app_selector_transition_animation_enabled": true,
+  "show_date_in_status_bar": true,
+  "show_time_in_status_bar": true,
+  "status_bar_clock_size": 32,
+  "back_button_action": "",
+  "date_format": "d MMMM, EEEE",
+  "time_format": "H:mm",
+  "wifi_usage_period": "daily",
+  "show_wifi_widget_in_status_bar": false,
+  "show_network_indicator_in_status_bar": true,
+  "accent_color": "FFFFFF",
+  "screensaver_clock_style": "minimal",
+  "screensaver_animation_style": "bounce",
+  "time_based_wallpaper_enabled": false,
+  "show_inputs_widget_in_status_bar": true,
+  "show_continue_watching": false,
+  "continue_watching_card_size": "normal",
+  "continue_watching_max_items": 15,
+  "continue_watching_show_progress": true,
+  "continue_watching_show_percentage": true,
+  "continue_watching_show_description": true,
+  "continue_watching_order": 0,
+  "continue_watching_hide_threshold": 0,
+  "hidden_watch_next_program_ids": [],
+  "hidden_watch_next_packages": [],
+  "start_on_boot": false,
+  "show_notifications_widget_in_status_bar": false,
+  "auto_hide_notifications_widget": false,
+  "app_language": "",
+  "show_weather_in_status_bar": false,
+  "show_weather_warnings": true,
+  "temperature_unit": "celsius",
+  "tv_apps_section_order_default_v1": true,
+  "blocked_notification_packages_csv": "",
+  "last_seen_build": 8123,
+  "custom_banner_org.smarttube.stable": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/youtube.png",
+  "custom_banner_ru.iptvremote.android.iptv.pro": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/iptv.png",
+  "custom_banner_com.sec.android.app.sbrowser": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/internet.png",
+  "custom_banner_com.cvte.tv.media": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/media.png",
+  "custom_banner_com.cvte.tv.androidsetting": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/settings.png",
+  "custom_banner_com.ecloud.eairplay": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/airplay.png",
+  "custom_banner_com.ecloud.eshare.server": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/eshare.png",
+  "custom_banner_com.android.documentsui": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/files.png",
+  "custom_banner_com.brave.browser": "/sdcard/Android/data/com.leanbitlab.ltvL/files/tiles/internet.png"
+ },
+ "apps": [
+  {
+   "packageName": "com.leanbitlab.ltvL",
+   "name": "LTvLauncher",
+   "version": "2026.12.22",
+   "hidden": true,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "ru.iptvremote.android.iptv.pro",
+   "name": "IPTV Pro",
+   "version": "9.1.25",
+   "hidden": false,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "cn.zeasn.launcher.vstoresubclient.cvte",
+   "name": "Zeasn Launcher",
+   "version": "1.2.10",
+   "hidden": true,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.android.browser",
+   "name": "Browser",
+   "version": "7.0",
+   "hidden": true,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.cvte.tv.androidsetting",
+   "name": "Settings",
+   "version": "2.0-SNAPSHOT",
+   "hidden": false,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.android.documentsui",
+   "name": "Downloads",
+   "version": "7.0",
+   "hidden": false,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.cvte.tv.media",
+   "name": "Multimedia",
+   "version": "2.1.0-SNAPSHOT",
+   "hidden": false,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.ecloud.eairplay",
+   "name": "AirPlay",
+   "version": "5.7.8",
+   "hidden": false,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.ecloud.eshare.server",
+   "name": "EShareServer",
+   "version": "v4.7.8",
+   "hidden": false,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.sec.android.app.sbrowser",
+   "name": "Internet",
+   "version": "21.0.3.6",
+   "hidden": true,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "org.smarttube.stable",
+   "name": "SmartTube",
+   "version": "32.99",
+   "hidden": false,
+   "lastLaunchedAt": null
+  },
+  {
+   "packageName": "com.brave.browser",
+   "name": "Brave",
+   "version": "1.60.125",
+   "hidden": false,
+   "lastLaunchedAt": null
+  }
+ ],
+ "categories": [
+  {
+   "id": 1,
+   "name": "TV Apps",
+   "sort": 0,
+   "type": 0,
+   "rowHeight": 135,
+   "columnsCount": 5,
+   "order": 2
+  },
+  {
+   "id": 2,
+   "name": "Non-TV Apps",
+   "sort": 0,
+   "type": 0,
+   "rowHeight": 135,
+   "columnsCount": 5,
+   "order": 3
+  }
+ ],
+ "appsCategories": [
+  {
+   "categoryId": 1,
+   "appPackageName": "org.smarttube.stable",
+   "order": 0
+  },
+  {
+   "categoryId": 1,
+   "appPackageName": "ru.iptvremote.android.iptv.pro",
+   "order": 1
+  },
+  {
+   "categoryId": 1,
+   "appPackageName": "com.brave.browser",
+   "order": 2
+  },
+  {
+   "categoryId": 1,
+   "appPackageName": "com.cvte.tv.media",
+   "order": 3
+  },
+  {
+   "categoryId": 2,
+   "appPackageName": "com.cvte.tv.androidsetting",
+   "order": 0
+  },
+  {
+   "categoryId": 2,
+   "appPackageName": "com.ecloud.eairplay",
+   "order": 1
+  },
+  {
+   "categoryId": 2,
+   "appPackageName": "com.ecloud.eshare.server",
+   "order": 2
+  },
+  {
+   "categoryId": 2,
+   "appPackageName": "com.android.documentsui",
+   "order": 3
+  },
+  {
+   "categoryId": 2,
+   "appPackageName": "com.leanbitlab.ltvL",
+   "order": 10
+  },
+  {
+   "categoryId": 2,
+   "appPackageName": "cn.zeasn.launcher.vstoresubclient.cvte",
+   "order": 11
+  },
+  {
+   "categoryId": 2,
+   "appPackageName": "com.android.browser",
+   "order": 12
+  }
+ ],
+ "spacers": [
+  {
+   "id": 1,
+   "height": 130,
+   "order": 1
+  }
+ ]
+}

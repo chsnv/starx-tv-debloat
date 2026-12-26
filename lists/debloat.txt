@@ -1,0 +1,25 @@
+# Söndürülən paketlər (pm disable-user). Silinmir, "tv.sh restore" hamısını qaytarır.
+# Saxlamaq istədiyin sətrin əvvəlinə # qoy.
+
+# Mağaza və reklam
+cm.aptoidetv.pt.cvt_platform7              # Aptoide TV
+cn.zeasn.cvte.mtk.vstoresubclient          # Zeasn mağazası
+com.cvte.tv.appstore                       # CVTE mağazası
+com.zeasn.services.general                 # Zeasn hava, axtarış, xəbər lenti
+com.zeasn.tv.assistant.cvte                # Zeasn köməkçisi
+
+# İstifadə olunmayan Google hissələri
+com.google.android.voicesearch
+com.google.android.marvin.talkback         # görmə məhdudiyyəti üçün ekran oxuyucu: lazımdırsa saxla
+com.svox.pico                              # səsli oxuma
+com.google.android.feedback
+com.google.android.partnersetup
+com.google.android.onetimeinitializer
+com.google.android.youtube.tv              # köhnə YouTube, yerinə SmartTube
+
+# Digər
+com.android.printservice.recommendation
+com.android.bluetooth                      # bizim TV-də hər ~8 saniyədən bir çökürdü; Bluetooth cihazın varsa saxla
+
+# HEÇ VAXT söndürmə: com.talents.huanclientauth
+# cleanyourtv layihəsinə görə onsuz bu lövhədə TV açılmır.

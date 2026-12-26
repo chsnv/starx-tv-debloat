@@ -1,0 +1,1 @@
+_ --enable-low-end-device-mode --mse-video-buffer-size-limit-mb=30 --mse-audio-buffer-size-limit-mb=4 --renderer-process-limit=1
